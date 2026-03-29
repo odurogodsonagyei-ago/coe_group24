@@ -1,0 +1,12 @@
+﻿Name,Quantity,Component
+"U1",1," Arduino Uno R3"
+"U2",1," Temperature Sensor [TMP36]"
+"PIEZO1",1," Piezo"
+"R1, R5",2,"150 Ω Resistor"
+"R3",1,"220 Ω Resistor"
+"SRead button, SUP, SDOWN, S1, SPower button",5," Pushbutton"
+"U3",1," LCD 16 x 2"
+"Rpot1",1,"250 kΩ Potentiometer"
+"DRed",1,"Red LED"
+"DGreen",1,"Green LED"
+"R4",1,"10 kΩ Resistor"
